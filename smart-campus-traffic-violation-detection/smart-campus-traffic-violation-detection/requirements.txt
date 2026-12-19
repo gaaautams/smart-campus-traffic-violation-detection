@@ -1,0 +1,10 @@
+# Smart Campus Traffic Violation Detection
+# Python 3.10+ recommended.
+#
+# The rules engine, synthetic demo, logging, reports, and tests use only the
+# standard library. The packages below are needed for real video processing
+# and YOLO inference (ultralytics pulls in PyTorch automatically).
+
+ultralytics>=8.0
+opencv-python>=4.8
+numpy>=1.24
